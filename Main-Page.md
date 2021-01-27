@@ -1,0 +1,1 @@
+The **Main Page** of the site is... the main page. It contains a slider with two buttons, as well as links to [Point Game](https://woodstuff.github.io/pointgame) and [AGS](https://woodstuff.github.io/ags).
