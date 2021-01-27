@@ -1,0 +1,1 @@
+**Rocks** is a really bad idle game.
